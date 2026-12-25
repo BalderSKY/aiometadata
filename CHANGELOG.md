@@ -2,6 +2,87 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [4.4.0](https://github.com/cedya77/aiometadata/compare/v4.3.2...v4.4.0) (2026-12-25)
+
+
+### Features
+
+* **auth:** keep sign-ins in the database instead of Redis ([cdd13a7](https://github.com/cedya77/aiometadata/commit/cdd13a766b033a1ed16646f8166232fbd1936138))
+* **catalogs:** duplicate an MDBList list to sort and filter each copy its own way ([31b9d29](https://github.com/cedya77/aiometadata/commit/31b9d2911661f412507a09b2f3fe78128bc99900))
+* **catalogs:** duplicate an MDBList list to sort and filter each copy its own way ([936200b](https://github.com/cedya77/aiometadata/commit/936200b84c521acd0606c90bfa8a3dc0e650906d))
+* **collections:** export and share only the collections with chosen tags ([#1019](https://github.com/cedya77/aiometadata/issues/1019)) ([f226819](https://github.com/cedya77/aiometadata/commit/f226819777c0a98e035bc2523881d84e8b77c975))
+* **dashboard:** share a title as a picture card ([990fc6b](https://github.com/cedya77/aiometadata/commit/990fc6b3d78756e9edf9433bdaa14cff9e0c5bac))
+* **dashboard:** show films on the Jellyfin calendar ([bbda5f6](https://github.com/cedya77/aiometadata/commit/bbda5f6812c6d18fbdb9b136ace4524f6fc2f9ac))
+* **jellyfin:** add popular film releases to the calendar ([c79f771](https://github.com/cedya77/aiometadata/commit/c79f771b7e84c811f0c3b77ebd30c93909d8587f))
+* **jellyfin:** choose the image Continue Watching and Next Up show, for everyone or per person ([802b29f](https://github.com/cedya77/aiometadata/commit/802b29f271d0c8714a9b1d292bcbd63031dc4f86))
+* **jellyfin:** let the main user set app and playback defaults for everyone ([33f64ad](https://github.com/cedya77/aiometadata/commit/33f64ad845a8a8eb5df47022f85ee2960a92051a))
+* **jellyfin:** let the main user set app and playback defaults for everyone ([38a22b3](https://github.com/cedya77/aiometadata/commit/38a22b33df6bde62fb3589a998c09a36afb194c0))
+* **jellyfin:** play an anime's opening on its page ([e570499](https://github.com/cedya77/aiometadata/commit/e570499eef7bbbb6154f909bb383678b5e0d2666))
+* **jellyfin:** play intro clips before films ([45d04b1](https://github.com/cedya77/aiometadata/commit/45d04b1757c2dd1dd739c4818b811e1d0970ae3f))
+* **jellyfin:** play what a signed-in client was given when the player drops the token ([f44ebb0](https://github.com/cedya77/aiometadata/commit/f44ebb072e47a07760632191e37c809217b1b215))
+* **jellyfin:** send each version's release details for the AIOStreams app's search, quick filters and badges ([479e39c](https://github.com/cedya77/aiometadata/commit/479e39ca0e7b2bd1127f186ce1eff3839f587afe))
+* **jellyfin:** send each version's release details for the AIOStreams app's search, quick filters and badges ([cff33e8](https://github.com/cedya77/aiometadata/commit/cff33e89f5678b3175ec4e7fafa545dc27521d2f))
+* **jellyfin:** start on the user's preferred tracks and play without a token ([768f2bf](https://github.com/cedya77/aiometadata/commit/768f2bf16e6ce2435a139e98b572e94bdae97f17))
+* **jellyfin:** start playback on the audio and subtitle track the user's preferences ask for ([56bc657](https://github.com/cedya77/aiometadata/commit/56bc657bef33d8416ca5665dbb145f8adb04acbb))
+* **recommendations:** apply the thinking level to Gemini models ([03a57b8](https://github.com/cedya77/aiometadata/commit/03a57b8f241da08d95a0775e34052cb8b2e0c732))
+* **tags:** list tags alphabetically and search them in the tag dialogs ([9168e7d](https://github.com/cedya77/aiometadata/commit/9168e7d7f754752f812ddc453700bf56468103b4))
+* **tags:** list tags alphabetically wherever they are picked or managed ([ad2867e](https://github.com/cedya77/aiometadata/commit/ad2867ebe252595531ad51be3b53a0268b1c0409))
+* **tags:** search tags in the tag dialogs once there are more than ten ([523982d](https://github.com/cedya77/aiometadata/commit/523982d81f27ff65fa6344bf8de6c485df4e5356))
+
+
+### Bug Fixes
+
+* **ai-search:** keep every intact entry when a stray quote or missing brace breaks the reply ([7c58b73](https://github.com/cedya77/aiometadata/commit/7c58b7351a006806e1d11dee12b6c74ecb184551))
+* **ai-search:** keep the entries that parse when one is malformed ([957c1c9](https://github.com/cedya77/aiometadata/commit/957c1c93bf52565d784325a178297af02a27b5b8))
+* **anilist:** fill list pages when entries are hidden from status lists ([bd23cc9](https://github.com/cedya77/aiometadata/commit/bd23cc92873074ebc5fabb561c67ff336346a6e8))
+* **anilist:** keep your own Completed list visible when watched titles are hidden ([dc0fcbc](https://github.com/cedya77/aiometadata/commit/dc0fcbc814da25c46ede4187029d51a837382994))
+* **anilist:** read every chunk when AniList splits a list ([47820cc](https://github.com/cedya77/aiometadata/commit/47820cc53dc3d391ec4521ce13823c2a4407d690))
+* **anilist:** retry failed catalogs after two minutes ([38fdeda](https://github.com/cedya77/aiometadata/commit/38fdedadbf945d145b697cb054241ed39d487b26))
+* **catalog:** label cancelled and paused AniList titles correctly ([3c99a20](https://github.com/cedya77/aiometadata/commit/3c99a2014a888741bc0c16a665bff12e78ca07b2))
+* **catalog:** trim a shared catalog page to each reader's cast count and give them their own links ([bf36c28](https://github.com/cedya77/aiometadata/commit/bf36c288e278b6cdd91ccf58e8351f015f7bc4aa))
+* **catalog:** use real airing status in MAL and AniList list catalogs ([67571cf](https://github.com/cedya77/aiometadata/commit/67571cfed4360ac37f668f05689258aa9159a44d))
+* **catalog:** use real airing status in MAL and AniList list catalogs ([388a002](https://github.com/cedya77/aiometadata/commit/388a00201d56af9efa64991f82a0c9a37dee54b5)), closes [#994](https://github.com/cedya77/aiometadata/issues/994)
+* **collections:** keep an MDBList catalog's order, filters and source URL in exported files ([6363250](https://github.com/cedya77/aiometadata/commit/6363250fa942b73df4f9c66077c492ca9d278a96))
+* **id-mappings:** keep each download's ETag beside its file so instances sharing Redis all get new exports ([d26e565](https://github.com/cedya77/aiometadata/commit/d26e565f45ea2e2be8353d11ccbe4427ddd4daf6))
+* **id-resolver:** stop serving cached ids that a newer mapping export has changed or withdrawn ([c9b0fa6](https://github.com/cedya77/aiometadata/commit/c9b0fa6470b85e92a9a66c2ea3c33176c91c89c2))
+* **jellyfin:** expose Dolby Vision profile and compatibility ID ([dcd0efa](https://github.com/cedya77/aiometadata/commit/dcd0efa541d5cf7d85e22d3fd0bed32b09ecee36))
+* **jellyfin:** expose Dolby Vision profile and compatibility ID ([f9d2c6d](https://github.com/cedya77/aiometadata/commit/f9d2c6ddb64589bbbe1d070e991d389135a0f009))
+* **jellyfin:** give the AIOStreams apps their own custom CSS setting ([207dbd2](https://github.com/cedya77/aiometadata/commit/207dbd21f49a5db30daf51f606e9016b769cdad6))
+* **jellyfin:** keep each user's own playback settings apart from everyone's ([#1021](https://github.com/cedya77/aiometadata/issues/1021)) ([8f26658](https://github.com/cedya77/aiometadata/commit/8f266586b3447f1603f551d1bea119e61c166d0a))
+* **jellyfin:** keep unreleased watchlist films in upcoming ([c74f630](https://github.com/cedya77/aiometadata/commit/c74f63036eed93cfa7482d0cebfc52304b60f3dc))
+* **jellyfin:** keep unreleased watchlist films in upcoming when digital filter is on ([f7edb59](https://github.com/cedya77/aiometadata/commit/f7edb59c605111bc3aaf7c2242a5a7fe437cf752))
+* **jellyfin:** keep unreleased watchlist titles in Upcoming, the calendar and Favourites ([8b10e66](https://github.com/cedya77/aiometadata/commit/8b10e6665278140b7be4840a13f04854a993a920))
+* **jellyfin:** let a user save only their own playback settings, without losing their watched point ([71c507a](https://github.com/cedya77/aiometadata/commit/71c507af01eb3b022626911450961caec2fe0d31))
+* **jellyfin:** list languages so clients can offer them in their settings ([31c6add](https://github.com/cedya77/aiometadata/commit/31c6adde8b7221d09635d541a521c074acffd5f6))
+* **jellyfin:** mark out-of-spec Dolby Vision releases invalid and prefer HLG over a generic HDR tag ([d3dbdfd](https://github.com/cedya77/aiometadata/commit/d3dbdfd9caa3f7575a04024dc645760456b7868d))
+* **jellyfin:** mark out-of-spec Dolby Vision releases invalid and prefer HLG over a generic HDR tag ([ac8123d](https://github.com/cedya77/aiometadata/commit/ac8123d7720ba4e46ce7b75249edc5290dd3a9a7))
+* **jellyfin:** read a subtitle language named by one word of a longer label ([b700cef](https://github.com/cedya77/aiometadata/commit/b700cef5c86af823748ce515b595b60e78e442d9))
+* **jellyfin:** report each Dolby Vision release's fallback layer in VideoRangeType ([9b5d05b](https://github.com/cedya77/aiometadata/commit/9b5d05b1f8e550ea3725a6465844eb4a58656bfc))
+* **jellyfin:** resume Continue Watching at the saved position ([bb3c4eb](https://github.com/cedya77/aiometadata/commit/bb3c4eb355ab7e571818c3224cd3e5b1d1dec604))
+* **jellyfin:** resume Continue Watching at the saved position ([26204df](https://github.com/cedya77/aiometadata/commit/26204df01a08fe36dcbdda23f0ce5092285f544c))
+* **jellyfin:** send custom CSS to the AIOStreams app ([b7af8aa](https://github.com/cedya77/aiometadata/commit/b7af8aaa5963e5358acc05ca688f129542b6a6ce))
+* **jellyfin:** show an item's own art when it is asked for by a tag it was never listed with ([286c311](https://github.com/cedya77/aiometadata/commit/286c311507fb4d3ccbe7e48d564b69ae8081a6e4))
+* **posterCache:** count downloads in progress and keep images pinned during eviction ([ccc96f5](https://github.com/cedya77/aiometadata/commit/ccc96f5ff4ca08bdfa0ce2c438ea96da19b97452))
+* **posterCache:** enforce warm queue capacity on dequeue and keep eviction under budget ([d6047ed](https://github.com/cedya77/aiometadata/commit/d6047ed4bced2c8093e3caa336f3652754b0e690))
+* **posterCache:** enforce warm queue capacity on dequeue and keep eviction under budget ([d09171c](https://github.com/cedya77/aiometadata/commit/d09171cfe8c197dee85cdf227f19150ad04841e0))
+* **recommendations:** keep every intact pick when a stray quote or missing brace breaks the reply ([26a08b5](https://github.com/cedya77/aiometadata/commit/26a08b5d3d0ec88e6fe99e1cfc7fbceb9eada1e2))
+* **recommendations:** let a longer picks timeout cover every step of a row ([bae6128](https://github.com/cedya77/aiometadata/commit/bae6128b74971dee5c90d5a61bb754c9d225c44d))
+* **recommendations:** show a row build stopped by a server restart as failed ([bc305fb](https://github.com/cedya77/aiometadata/commit/bc305fbb3463a69907223f05737a677a7359cb81))
+* **tags:** keep the keyboard closed and the results visible in tag search on phones ([b4b32bb](https://github.com/cedya77/aiometadata/commit/b4b32bb7df4ac8a69a252360c400d449b8e5bf3b))
+* **tvdb:** stop repeating the same TVDB id search while one page is built ([69f5ef0](https://github.com/cedya77/aiometadata/commit/69f5ef0fa5d74e301654b799a8903233be606562))
+* **tvdb:** stop repeating the same TVDB id search while one page is built ([f359f76](https://github.com/cedya77/aiometadata/commit/f359f76daa5440ef73c2206167da6ef2a74bb731))
+* **warming:** run a held cache epoch warm when warming hours open ([beb659c](https://github.com/cedya77/aiometadata/commit/beb659c90874c0f2b3503f1021378ad95f4482d0))
+* **warming:** start any due warm when warming hours open ([d6ea08f](https://github.com/cedya77/aiometadata/commit/d6ea08fc295cf4092dccfe1515a1d1f134b4c6de))
+* **warming:** wait for warming hours before the first catalog warm ([af91714](https://github.com/cedya77/aiometadata/commit/af9171457af9f0b95db3be8ecae120af6cef6283))
+* **warming:** wait for warming hours before the first catalog warm ([bb09657](https://github.com/cedya77/aiometadata/commit/bb096575be2fbe5eb3c0ab56e6e235572a2925f0)), closes [#986](https://github.com/cedya77/aiometadata/issues/986)
+
+
+### Performance Improvements
+
+* **cache:** work out a config's meta profile hashes once per kind of title ([fc51ab8](https://github.com/cedya77/aiometadata/commit/fc51ab88691ce9dad1ef6328c616979231d65021))
+* **static:** cache public images for 24 hours ([605cbd7](https://github.com/cedya77/aiometadata/commit/605cbd77c137fb198d5f902b0efb88d8f8c81022))
+* **static:** cache public images for 24 hours ([eaf99f6](https://github.com/cedya77/aiometadata/commit/eaf99f6ef237586ef59e43cd8d39cabe5b4d3f1f))
+
 ## [4.3.2](https://github.com/cedya77/aiometadata/compare/v4.3.1...v4.3.2) (2026-12-15)
 
 
